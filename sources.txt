@@ -1,0 +1,3 @@
+https://opensource.com/article/21/6/ssh-windows
+https://www.osdeploy.com/blog/2021/windowscapability-and-windowspackage
+https://medium.com/featurepreneur/ssh-in-python-using-paramiko-e08fd8a039f7
