@@ -11,12 +11,10 @@ SSH_PORTS=[]
 while(True):
     SSH_IP_ADDRESSES.append(input("Enter your IP address ").strip())
     SSH_PORTS.append(input("Enter your port, press enter to use default port (DEFAULT PORT IS 22) ").strip() or "22")
-
     SSH_USERNAMES.append(input("Enter your Username for corresponding IP address ").strip())
     SSH_PASSWORDS.append(input("Enter your Password for above ").strip())
 
     breaker=input("Do you want to add another one? [Y,N] ".strip())
-
     if(breaker=='N' or breaker=='n'):
         print("[+] Enter the command you need to run on these nodes")
         break
